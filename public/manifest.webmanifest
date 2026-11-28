@@ -1,0 +1,25 @@
+{
+  "name": "DragonBall",
+  "short_name": "DragonBall",
+  "description": "Explora personajes, poderes y transformaciones del universo Dragon Ball.",
+  "theme_color": "#F97316",
+  "background_color": "#F97316",
+  "display": "standalone",
+  "scope": "./",
+  "start_url": "./",
+  "icons": [
+    
+    {
+      "src": "icons/db-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/db-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
