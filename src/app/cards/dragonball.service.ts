@@ -27,7 +27,7 @@ export interface RespuestaPersonajes {
 })
 export class DragonballService {
 
-  private apiUrl =  'http://127.0.0.1:5000/api/personajes';
+  private apiUrl = 'https://dragonballflask.onrender.com/api/personajes';
 
   constructor(private http: HttpClient) { }
 
