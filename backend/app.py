@@ -7,7 +7,11 @@ app = Flask(__name__)
 # Permitir conexiones desde Angular
 CORS(app, resources={
     r"/api/*": {
-        "origins": "*"
+        "origins": [
+            "http://localhost:4200",
+            "http://127.0.0.1:4200",
+            "https://dragonball-4dfy.onrender.com"
+        ]
     }
 })
 
